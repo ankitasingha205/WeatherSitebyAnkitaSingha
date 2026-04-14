@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>My Weather Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <h2>⛅Weather App</h2>
+
+  <div class="search">
+    <input type="text" id="city" placeholder="Enter city...">
+    <button onclick="getWeather()">🔍</button>
+  </div>
+
+  <div id="current" class="card"></div>
+
+  <div class="row">
+    <div id="yesterday" class="card small"></div>
+    <div id="tomorrow" class="card small"></div>
+  </div>
+
+  <p id="error"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
